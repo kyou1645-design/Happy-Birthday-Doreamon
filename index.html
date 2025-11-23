@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>To the Girl I Adore......</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@700;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- ===== FIRST SECTION: WELCOME & QUIZ ===== -->
+  <!-- <div id="welcomeSection">
+    <div class="container" id="welcome-container">
+      <div class="main-heading">
+        Happy Birthday! <span class="balloon-emoji">🎈</span>
+      </div>
+      <div class="sub-heading">
+        My Amazing Friend <span class="heart">💜</span>
+      </div>
+      <div class="desc">
+        Get ready for a special surprise made just for you
+        <span class="balloon-emoji">🎈</span>
+        <span class="balloon-emoji">🎉</span>
+      </div> -->
+  
+      <div id="welcomeSection">
+    <div class="container" id="welcome-container">
+      <div class="main-heading">
+        Happy Birthday! <span class="balloon-emoji">🎈</span>
+      </div>
+      <div class="sub-heading">
+        To The One And Only,Doreamon! <span class="heart">💜</span>
+      </div>
+      <div class="desc">
+      Get ready for a special surprise made just for you
+        <span class="balloon-emoji">🎈</span>
+        <span class="balloon-emoji">🎉</span>
+      </div>
+
+
+      <button class="start-btn" id="start-btn">
+        <span style="font-size:26px;">🎁</span> 
+        Start the Surprise! 
+        <span style="font-size:22px;">🎵</span>
+      </button>
+      <div class="desc-small">
+        <span style="font-size:20px;">🎵</span>
+       Most Important Person in My Life...
+      </div>
+    </div>
+    
+    <div id="quizapp">
+      <div class="quiz-card" id="quiz-card">
+        <div class="quiz-title">
+          Birthday Quiz! <span style="font-size:28px;display:inline-block;">🎯</span>
+        </div>
+        <div class="quiz-score" id="quiz-score">0/5</div>
+        <div class="quiz-desc">
+          Answer these fun questions to unlock your surprise! <span style="font-size:22px;">🎁</span>
+        </div>
+        <form id="quiz-form" autocomplete="off" novalidate>
+          <div class="question-label" id="question-label">Question 1:</div>
+          <div class="question-text" id="question-text">What's my favorite snack?</div>
+          <input class="quiz-input" id="quiz-input" type="text" placeholder="Type your answer here..."/>
+          <button class="quiz-submit-btn" id="quiz-submit-btn" type="submit">Submit Answer ✨</button>
+        </form>
+        <div id="msg-aria" aria-live="polite" style="position: absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SECOND SECTION: BALLOON POPPING & PAGES ===== -->
+  <div id="balloonSection">
+    <div id="balloonContainer">
+      <div class="pop-balloon">1</div>
+    </div>
+
+    <div id="pagesContainer">
+      <div class="page surprise-page active" id="page1">
+        <div class="surprise-header">
+          <div>
+            <span class="party-emoji">🎉</span>
+            <span class="surprise-title">Surprise!</span>
+            <span class="party-emoji">🎉</span>
+          </div>
+          <p class="subtitle">You made it through all the challenges! 🌟</p>
+        </div>
+        <div class="celebration-card">
+          <h2 class="celebrating-title">Celebrating You! 🎂</h2>
+          <img
+            src="image-9.jpg"
+            alt="Celebration"
+            class="celebration-img"
+          />
+        </div>
+      </div>
+
+
+
+      <div class="page memory-page" id="page2">
+         <div class="memory-header">
+          <div>
+            <span style="font-size: 3rem">📸</span>
+            <h1 class="memory-title">Moments That Matter 💫</h1>
+          </div>
+          <p class="memory-subtitle">
+            Swipe through our shared smiles! 😊 💕
+          </p>
+        </div>
+
+        <div class="memory-grid">
+          <div class="memory-item" onclick="openOverlay(0)">
+            <img
+              src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&h=400&fit=crop"
+              alt="Friends Memory"
+              class="memory-img"
+            />
+            <p class="memory-caption">Remember this amazing day? 🌟</p>
+          </div>
+          <div class="memory-item" onclick="openOverlay(1)">
+            <img
+              src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&h=400&fit=crop"
+              alt="Party Fun"
+              class="memory-img"
+            />
+            <p class="memory-caption">So much fun together! 🎉</p>
+          </div>
+          <div class="memory-item" onclick="openOverlay(2)">
+            <img
+              src="https://images.unsplash.com/photo-1495954484750-af469f2f9be5?w=600&h=400&fit=crop"
+              alt="Sunset Moment"
+              class="memory-img"
+            />
+            <p class="memory-caption">Beautiful moments ✨</p>
+          </div>
+          <div class="memory-item" onclick="openOverlay(3)">
+            <img
+              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=400&fit=crop"
+              alt="Adventure Time"
+              class="memory-img"
+            />
+            <p class="memory-caption">Adventures we shared 🌈</p>
+          </div>
+        </div>
+        <button class="continue-btn" onclick="goToNextPage()">
+          Continue to Gifts 🎁
+        </button>
+      </div>
+
+      <div class="page gifts-page" id="page3">
+        <div class="gifts-header">
+          <h1 class="gifts-title">🎁 Your Special Gifts</h1>
+          <p class="gifts-subtitle">
+            Click each gift to unwrap your surprises! 🎁
+          </p>
+        </div>
+        <div class="gifts-grid">
+          <div class="gift-card opened" data-gift="0">
+            <div class="gift-icon">💖</div>
+            <h3 class="gift-title">Endless Love</h3>
+            <p class="gift-description">
+              A heart full of love and appreciation for you! 💖
+            </p>
+          </div>
+          <div class="gift-card" data-gift="1">
+            <div class="gift-icon">✨</div>
+            <h3 class="gift-title">???</h3>
+            <p class="gift-description">Click to unwrap!</p>
+          </div>
+          <div class="gift-card" data-gift="2">
+            <div class="gift-icon">⭐</div>
+            <h3 class="gift-title">???</h3>
+            <p class="gift-description">Click to unwrap!</p>
+          </div>
+          <div class="gift-card" data-gift="3">
+            <div class="gift-icon">🎵</div>
+            <h3 class="gift-title">???</h3>
+            <p class="gift-description">Click to unwrap!</p>
+          </div>
+          <div class="gift-card" data-gift="4">
+            <div class="gift-icon">📷</div>
+            <h3 class="gift-title">???</h3>
+            <p class="gift-description">Click to unwrap!</p>
+          </div>
+          <div class="gift-card" data-gift="5">
+            <div class="gift-icon">🎁</div>
+            <h3 class="gift-title">???</h3>
+            <p class="gift-description">Click to unwrap!</p>
+          </div>
+        </div>
+
+        <div class="gifts-footer">
+          <p class="footer-text">Open all gifts first! 🎁</p>
+          <button class="submit-btn" id="submitBtn" disabled>
+            Continue ✨
+          </button>
+        </div>
+      </div>
+
+      <div class="page next-page" id="page4">
+        <h1>🎈 More Surprises Coming! 🎈</h1>
+        <p>The journey continues...</p>
+        <p style="margin-top: 30px; font-size: 3rem">💝 ✨ 🌟</p>
+      </div>
+
+      <div class="unwrap-animation" id="unwrapAnimation">
+        <div class="unwrap-content">
+          <div class="unwrap-icon" id="unwrapIcon">🎁</div>
+          <div class="unwrap-text" id="unwrapText">Amazing Gift!</div>
+        </div>
+      </div>
+
+      <div class="overlay" id="overlay" onclick="closeOverlay()">
+        <span class="close-overlay">×</span>
+        <div class="overlay-content" onclick="event.stopPropagation()">
+          <img src="" alt="Memory" class="overlay-img" id="overlayImg" />
+          <p class="overlay-text" id="overlayText"></p>
+        </div>
+      </div>
+    </div>
+
+    <audio id="popMusic" src="pop-song.mp3" loop></audio>
+    <audio id="birthdayMusic" src="ladki-beautiful.mp3"></audio>
+  </div>
+
+  <!-- ===== THIRD SECTION: FINAL SECTION CODE ===== -->
+  <div id="sectionContainer">
+    <div class="section-page1" id="sectionPage1">
+      <div class="section-hero-section">
+        <div class="section-hero-image"></div>
+        <div class="section-hero-quote">
+          "Here's to more laughter, love, and memories together 💕"
+        </div>
+      </div>
+
+      <div class="section-message-card">
+        <h1 class="section-message-title">A Special Message</h1>
+
+        <div class="section-greeting">Dear My Love,</div>
+
+        <div class="section-message-content">
+          Happy Birthday to the most amazing person in my life — you’re truly a gift to my heart. 🎂❤️
+        </div>
+
+        <div class="section-message-content">
+         Your presence fills my days with joy, my nights with comfort, and my heart with warmth. Every shared moment — every laugh, every deep talk — is a reminder of how beautifully you brighten my life.
+        </div>
+
+        <div class="section-message-content">
+         Today is all about celebrating YOU — the incredible person you are. Thank you for being such a wonderful friend, for always showing up, and for adding so much fun and joy to my life.
+        </div>
+
+        <div class="section-message-content">
+          Here's to another year of amazing memories, endless laughter, and
+          all the happiness you deserve!
+        </div>
+
+        <div class="section-signature">
+          With all my love,<br />
+          Doreamon 💕
+        </div>
+
+        <button class="section-magic-button" id="sectionMagicBtn">
+          ✨ Click to See Magic ✨
+        </button>
+        <button class="section-next-button" id="sectionNextBtn">
+          🎉 Continue to Gallery 🎉
+        </button>
+      </div>
+    </div>
+
+    <div class="section-magic-message" id="sectionMagicMessage">
+      <h2>✨ HAPPY BIRTHDAY! ✨</h2>
+      <p>
+        May all your dreams come true!<br />You deserve all the happiness in
+        the world! 🎊🎈
+      </p>
+    </div>
+
+    <div class="section-page2" id="sectionPage2">
+      <div class="section-bg-animation"></div>
+      <div class="section-particles" id="sectionParticles"></div>
+
+      <div class="section-gallery-container">
+        <div class="section-center-message">
+          <h1>🎉 Happy Birthday! 🎉</h1>
+          <p>Celebrating You Today!</p>
+        </div>
+
+
+        <!-- ===== PHOTO CIRCLE SECTION ===== -->
+
+        <!-- <div class="section-photo-circle" id="sectionPhotoCircle">
+          <div class="section-photo-card" data-index="0">
+            <div class="section-photo-img">👔</div>
+            <div class="section-photo-caption">Professional &amp; Stylish</div>
+          </div>
+          <div class="section-photo-card" data-index="1">
+            <div class="section-photo-img">🎂</div>
+            <div class="section-photo-caption">Sweet Celebrations</div>
+          </div>
+          <div class="section-photo-card" data-index="2">
+            <div class="section-photo-img">🌈</div>
+            <div class="section-photo-caption">Colorful Moments</div>
+          </div>
+          <div class="section-photo-card" data-index="3">
+            <div class="section-photo-img">☀</div>
+            <div class="section-photo-caption">Bright &amp; Beautiful</div>
+          </div>
+          <div class="section-photo-card" data-index="4">
+            <div class="section-photo-img">🌸</div>
+            <div class="section-photo-caption">Natural Beauty</div>
+          </div>
+          <div class="section-photo-card" data-index="5">
+            <div class="section-photo-img">👗</div>
+            <div class="section-photo-caption">Fashion Forward</div>
+          </div>
+          <div class="section-photo-card" data-index="6">
+            <div class="section-photo-img">😊</div>
+            <div class="section-photo-caption">Pure Joy</div>
+          </div>
+          <div class="section-photo-card" data-index="7">
+            <div class="section-photo-img">💫</div>
+            <div class="section-photo-caption">Shining Star</div>
+          </div>
+        </div>
+      </div> -->
+
+<!-- ===== PHOTO CIRCLE SECTION ===== -->
+
+
+         <div class="section-photo-circle" id="sectionPhotoCircle">
+          <div class="section-photo-card" data-index="0">
+            <div class="section-photo-img">
+              <img src="image-1.jpg" alt="Professional &amp; Stylish">
+            </div>
+            <div class="section-photo-caption">Professional &amp; Stylish</div>
+          </div>
+          <div class="section-photo-card" data-index="1">
+            <div class="section-photo-img">
+              <img src="image-2.jpg" alt="Sweet Celebrations">
+            </div>
+            <div class="section-photo-caption">Sweet Celebrations</div>
+          </div>
+          <div class="section-photo-card" data-index="2">
+            <div class="section-photo-img">
+              <img src="image-3.jpg" alt="Colorful Moments">
+            </div>
+            <div class="section-photo-caption">Colorful Moments</div>
+          </div>
+          <div class="section-photo-card" data-index="3">
+            <div class="section-photo-img">
+              <img src="image-4.jpg" alt="Bright &amp; Beautiful">
+            </div>
+            <div class="section-photo-caption">Bright &amp; Beautiful</div>
+          </div>
+          <div class="section-photo-card" data-index="4">
+            <div class="section-photo-img">
+              <img src="image-5.jpg" alt="Bright &amp; Beautiful">
+            </div>
+            <div class="section-photo-caption">Natural Beauty</div>
+          </div>
+          <div class="section-photo-card" data-index="5">
+            <div class="section-photo-img">
+               <img src="image-6.jpg" alt="Bright &amp; Beautiful">
+            </div>
+            <div class="section-photo-caption">Fashion Forward</div>
+          </div>
+          <div class="section-photo-card" data-index="6">
+            <div class="section-photo-img">
+               <img src="image-7.jpg" alt="Bright &amp; Beautiful">
+            </div>
+            <div class="section-photo-caption">Pure Joy</div>
+          </div>
+          <div class="section-photo-card" data-index="7">
+            <div class="section-photo-img">
+               <img src="image-8.jpg" alt="Bright &amp; Beautiful">
+            </div>
+            <div class="section-photo-caption">Shining Star</div>
+          </div>
+        </div>
+      </div> 
+
+
+
+
+      <button class="section-final-page-btn" id="sectionFinalPageBtn">
+        🎁 Final Surprise! 🎁
+      </button>
+    </div>
+
+    <div class="section-photo-modal" id="sectionPhotoModal">
+      <div class="section-close-modal" id="sectionCloseModal">✕</div>
+      <div class="section-modal-content">
+        <div class="section-modal-photo">
+          <div class="section-modal-photo-img" id="sectionModalPhotoImg">👔</div>
+          <div class="section-modal-caption" id="sectionModalCaption">Professional &amp; Stylish</div>
+        </div>
+        <div class="section-modal-text">
+          <h2>✨ Special Memory ✨</h2>
+          <p>Every moment with you is precious!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-page3" id="sectionPage3">
+      <div class="section-final-content">
+        <div class="section-final-title">🎉 HAPPY BIRTHDAY! 🎉</div>
+        <div class="section-final-message">
+         I’m wishing you a year filled with love, peace, and happiness.
+May every one of your dreams unfold beautifully.
+You deserve the world — and I hope I can help give it to you. 🌟
+        </div>
+        <div class="section-gifts-container">
+          <div class="section-gift">🎁</div>
+          <div class="section-gift">🎈</div>
+          <div class="section-gift">🎂</div>
+          <div class="section-gift">🎊</div>
+          <div class="section-gift">💝</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <!-- <div class="section-page3" id="sectionPage3">
+      <div class="section-final-content">
+        <div class="section-final-title">🎉 HAPPY BIRTHDAY! 🎉</div>
+        <div class="section-final-message">
+         May this special day be a celebration of the amazing person you are and the beautiful journey you’re on.<br /> Thanks for being you—genuine, strong, and full of grace.<br /> I hope your year ahead is as wonderful as you’ve made my life.🌟
+        </div>
+        <div class="section-gifts-container">
+          <div class="section-gift">🎁</div>
+          <div class="section-gift">🎈</div>
+          <div class="section-gift">🎂</div>
+          <div class="section-gift">🎊</div>
+          <div class="section-gift">💝</div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+
+<!-- Audio files for different sections -->
+<audio id="popMusic" src="" loop></audio>
+<audio id="birthdayMusic" src=""></audio>
+<!-- NEW SONGS -->
+<!-- keep only this welcome audio element (one copy only) -->
+<audio id="welcomeMusic" src="tuning.mp3" loop preload="auto" playsinline></audio>
+<audio id="quizMusic" src="Gulabi-Aankhein.mp3"  style="display:none;" loop></audio>
+<audio id="memoryMusic" src="Tum-Ho-Toh.mp3"  style="display:none;" loop></audio>
+<audio id="finalMusic" src="Qaafiraana.mp3"  style="display:none;" loop></audio>
+
+<audio id="myAudio-1" controls src="Gulabi-Aankhein.mp3"  style="display:none;"></audio>
+<audio id="myAudio-2" controls src="quafiraana.mp3"  style="display:none;"></audio>
+<audio id="myAudio-3" controls src="Tum-Ho-Toh.mp3"  style="display:none;"></audio>
+<audio id="myAudio-4" controls src="tuning.mp3"  style="display:none;"></audio>
+</body>
+ <script src="script.js"></script>
+</html>
